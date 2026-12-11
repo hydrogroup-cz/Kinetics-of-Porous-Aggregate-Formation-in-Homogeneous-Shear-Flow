@@ -1,0 +1,1 @@
+Source code in this repository is licensed under the GNU General Public License v3.0 (GPL-3.0). Processed experimental datasets (data/) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
